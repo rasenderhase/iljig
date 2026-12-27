@@ -43,9 +43,9 @@
     "jest": "^30.4.2",
     "jest-auto-spies": "^3.0.1",
     "jest-environment-jsdom": "^30.3.0",
-    "jest-preset-angular": "^16.1.1",
-    "jsdom": "^27.1.0",
+    "jest-preset-angular": "^18.0.0",
+    "jsdom": "^31.0.0",
     "typescript": "^6.0.3",
-    "vitest": "^4.0.8"
+    "vitest": "^5.0.0"
   }
 }
