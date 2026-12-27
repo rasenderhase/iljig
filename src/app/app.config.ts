@@ -12,6 +12,6 @@ export const appConfig: ApplicationConfig = {
     provideRouter(routes, withComponentInputBinding()),
     provideHttpClient(),
     LobbyStore,
-    ...(ApiModule.forRoot(() => new Configuration()).providers || [])
+    ...(ApiModule.forRoot(() => new Configuration({ basePath: '' })).providers || [])
   ]
 };
