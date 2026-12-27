@@ -46,8 +46,8 @@
             </div>
             @if (lobby.trumpCard) {
                 <div class="trump-info">
-                    Trump Suit: <span class="trump-suit" [class]="lobby.trumpSuit?.toLowerCase()">{{ lobby.trumpSuit }}</span>
-                    (Indicator: {{ lobby.trumpCard.rank }} of {{ lobby.trumpCard.suit }})
+                    Trump Suit: <span class="trump-suit" [class]="lobby.trumpSuit?.toLowerCase()">{{ suitEmoji(lobby.trumpSuit) }}</span>
+                    (Indicator: {{ lobby.trumpCard.rank }} of {{ suitEmoji(lobby.trumpCard.suit) }})
                 </div>
             }
         </div>
@@ -76,7 +76,7 @@
                         <div class="card-stack">
                             @for (card of stack; track $index) {
                                 <div class="card mini" [class]="card.suit?.toLowerCase()" [style.z-index]="$index">
-                                    {{ card.rank }} {{ card.suit }}
+                                    {{ card.rank }} {{ suitEmoji(card.suit) }}
                                 </div>
                             }
                         </div>
@@ -113,7 +113,7 @@
                                  [class]="card.suit?.toLowerCase()"
                                  [class.selected]="isCardSelected(card)"
                                  (click)="toggleCard(card)">
-                                {{ card.rank }} {{ card.suit }}
+                                {{ card.rank }} {{ suitEmoji(card.suit) }}
                             </div>
                         }
                     </div>

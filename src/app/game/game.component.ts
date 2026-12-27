@@ -105,6 +105,13 @@ export class GameComponent implements OnInit {
     this.store.startPolling(computed(() => ({pin: this.pin(), playerId: this.playerId()})));
   }
 
+  suitEmoji(suit?: string): string {
+    const emojis: Record<string, string> = {
+      HEARTS: '♥️', CLUBS: '♣️', SPADES: '♠️', DIAMONDS: '♦️', JOKER: '🃏'
+    };
+    return suit ? emojis[suit] ?? suit : '';
+  }
+
   startGame() {
     this.store.startGame(this.pin());
   }
